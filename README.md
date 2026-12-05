@@ -33,7 +33,5 @@ scratch first, run `python3 build_image.py`, which regenerates
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=TODO_REFERRAL_CODE&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=b1frwaf1&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
 
-<!-- TODO: replace TODO_REFERRAL_CODE with @cheng-chen's referral code once the
-     make.fun account is connected (GET /api/me/referrals after login). -->
